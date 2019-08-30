@@ -4,6 +4,7 @@ Welcome to the FembedSDK wiki!
 1. .NET 4.5.2
 1. Newtonsoft.Json
 
+# List of Functions
 * DownloadFile
 * DownloadFileAsStream
 * GetDirectUrl

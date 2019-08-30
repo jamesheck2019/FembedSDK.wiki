@@ -1,7 +1,26 @@
 Welcome to the FembedSDK wiki!
 
+# Requirements
+1. .NET 4.5.2
+1. Newtonsoft.Json
+
+* DownloadFile
+* DownloadFileAsStream
+* GetDirectUrl
+* ImportToYourAccount
+* ListFolder
+* ListRemoteUpload
+* MultiRemoteUpload
+* RemoteUpload
+* RemoteUploadStatus
+* SetVideoThumbnail_Local
+* SetVideoThumbnail_Remote
+* UploadLocalFile
+* UserInfo
+* YoutubeRemoteUpload
 
 # Functions:
+[https://github.com/jamesheck2019/FembedSDK/blob/master/IClient.cs](https://github.com/jamesheck2019/FembedSDK/blob/master/IClient.cs)
 
 # Example:
 set client
